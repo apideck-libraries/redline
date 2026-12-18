@@ -2071,6 +2071,7 @@ textarea {
   color: inherit;
 }
 .intro-nav .owner-link {
+  align-self: center;
   color: var(--ink-2);
   font-size: 13px;
 }
