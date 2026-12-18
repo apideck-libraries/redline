@@ -1,0 +1,11 @@
+node_modules
+dist
+data
+*.log
+.vercel
+.env*.local
+.env*
+
+# Playwright
+/test-results/
+/playwright-report/
