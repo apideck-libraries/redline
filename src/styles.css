@@ -2051,6 +2051,25 @@ textarea {
 .intro-nav .spacer {
   flex: 1;
 }
+.intro-gh {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink-2);
+  font-size: 13px;
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background: rgba(255, 255, 255, 0.7);
+}
+.intro-gh:hover {
+  color: var(--ink);
+  border-color: rgba(0, 0, 0, 0.2);
+}
+.intro-foot a {
+  color: inherit;
+}
 .intro-nav .owner-link {
   color: var(--ink-2);
   font-size: 13px;
